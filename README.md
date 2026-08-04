@@ -1,21 +1,69 @@
 # Containers & Kubernetes Project
 
-Projeto acadêmico da disciplina de Containers & Kubernetes.
+Projeto desenvolvido para a disciplina de Containers & Kubernetes.
 
 ## Objetivo
 
-Demonstrar a utilização de Docker e Kubernetes para implantação de servidores web (Nginx e Apache HTTP Server).
+Criar duas aplicações web utilizando:
 
-## Tecnologias
-
-- Docker
-- Kubernetes
 - Nginx
 - Apache HTTP Server
 
-## Estrutura
+Containerizadas com Docker e posteriormente orquestradas utilizando Kubernetes.
 
-- docs/
-- docker/
-- kubernetes/
-- prints/
+## Tecnologias
+
+- Docker Desktop
+- Dockerfile
+- Nginx
+- Apache HTTP Server
+- Kubernetes (em desenvolvimento)
+
+## Estrutura do projeto
+
+```text
+docker/
+├── nginx/
+│   ├── Dockerfile
+│   └── index.html
+│
+└── apache/
+    ├── Dockerfile
+    └── index.html
+```
+
+## Como executar
+
+### Build da imagem do Nginx
+
+```bash
+docker build -t meu-nginx:v1 .
+```
+
+### Executar o container
+
+```bash
+docker run -d --name meu-nginx-container -p 8080:80 meu-nginx:v1
+```
+
+---
+
+### Build da imagem Apache
+
+```bash
+docker build -t meu-apache:v1 .
+```
+
+### Executar o container
+
+```bash
+docker run -d --name meu-apache-container -p 8081:80 meu-apache:v1
+```
+
+## Status
+
+- ✅ Planejamento
+- ✅ Configuração do ambiente
+- ✅ Docker
+- ⏳ Kubernetes
+- ⏳ Documentação final
