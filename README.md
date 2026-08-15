@@ -251,10 +251,14 @@ A arquitetura implementada utiliza dois Deployments independentes dentro do mesm
              │                     │
           Service               Service
              │                     │
-     localhost:8080       localhost:8081
+     port-forward 8080     port-forward 8081
+             │                     │
+       localhost:8080       localhost:8081
 ```
 
 Cada Deployment possui seu próprio conjunto de labels e seletores, permitindo que o respectivo Service encaminhe o tráfego para o Pod correto.
+
+O Service do Nginx foi configurado como `NodePort`, utilizando a porta `30080`. O Service do Apache permanece como `ClusterIP`, sendo acessado localmente através de `kubectl port-forward`.
 
 ## Teste de resiliência
 
@@ -266,10 +270,10 @@ Primeiramente, foi identificado o Pod do Nginx:
 kubectl get pods
 ```
 
-Em seguida, o Pod foi removido manualmente:
+Em seguida, o Pod foi removido manualmente utilizando seu nome atual:
 
 ```bash
-kubectl delete pod nginx-deployment-5b6775bf64-l9vf8
+kubectl delete pod <nome-do-pod-nginx>
 ```
 
 Como o Pod pertence a um Deployment configurado com uma réplica, o Kubernetes identificou que o estado desejado não estava sendo atendido e criou automaticamente um novo Pod.
@@ -292,6 +296,8 @@ Esse teste demonstra uma das características importantes da orquestração com 
 
 ## Status do projeto
 
+**Projeto concluído e pronto para entrega.** ✅
+
 * ✅ Planejamento
 * ✅ Configuração do ambiente
 * ✅ Docker
@@ -305,6 +311,13 @@ Esse teste demonstra uma das características importantes da orquestração com 
 * ✅ Validação dos Services
 * ✅ Execução simultânea do Nginx e Apache
 * ✅ Teste de resiliência do Kubernetes
-* ⏳ Documentação final em PDF
-* ⏳ Vídeo Pitch
-* ⏳ Revisão final e entrega
+* ✅ Documentação conceitual
+* ✅ Documentação em PDF
+* ✅ Evidências e prints
+* ✅ README
+* ✅ ROADMAP
+* ✅ Issues e planejamento no GitHub
+* ✅ Vídeo Pitch
+* ✅ Revisão final
+* ✅ Materiais de entrega separados
+* ✅ Projeto finalizado

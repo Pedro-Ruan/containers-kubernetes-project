@@ -69,45 +69,56 @@
 * [x] Revisar estrutura do projeto
 * [x] Atualizar README
 * [x] Atualizar ROADMAP
-* [ ] Capturar e selecionar prints das principais etapas
-* [ ] Organizar evidências na pasta `prints`
-* [ ] Elaborar documento conceitual sobre YAML
-* [ ] Explicar utilização do YAML no Kubernetes
-* [ ] Documentar o fluxo `kubectl apply`
-* [ ] Documentar as decisões de arquitetura
-* [ ] Documentar possibilidades de expansão da solução
-* [ ] Exportar documentação para PDF
-* [ ] Revisar documentação final
+* [x] Capturar e selecionar prints das principais etapas
+* [x] Organizar evidências na pasta `prints`
+* [x] Elaborar documento conceitual sobre YAML
+* [x] Explicar utilização do YAML no Kubernetes
+* [x] Documentar o fluxo `kubectl apply`
+* [x] Documentar as decisões de arquitetura
+* [x] Documentar possibilidades de expansão da solução
+* [x] Exportar documentação para PDF
+* [x] Revisar documentação final
 
 ---
 
 ## Fase 6 - Vídeo Pitch
 
-* [ ] Definir roteiro da apresentação
-* [ ] Preparar demonstração do ambiente
-* [ ] Demonstrar o problema da Web Solutions
-* [ ] Apresentar a solução com Docker e Kubernetes
-* [ ] Demonstrar os comandos de aplicação dos manifestos
-* [ ] Demonstrar os Pods e Services
-* [ ] Demonstrar o Nginx na porta 8080
-* [ ] Demonstrar o Apache na porta 8081
-* [ ] Demonstrar o teste de resiliência
-* [ ] Gravar vídeo com duração máxima de 4 minutos
-* [ ] Revisar gravação
-* [ ] Publicar vídeo no YouTube
-* [ ] Obter link do vídeo
+* [x] Definir roteiro da apresentação
+* [x] Preparar demonstração do ambiente
+* [x] Demonstrar o problema da Web Solutions
+* [x] Apresentar a solução com Docker e Kubernetes
+* [x] Demonstrar os comandos de aplicação dos manifestos
+* [x] Demonstrar os Pods e Services
+* [x] Demonstrar o Nginx na porta 8080
+* [x] Demonstrar o Apache na porta 8081
+* [x] Demonstrar o teste de resiliência
+* [x] Gravar vídeo com duração máxima de 4 minutos
+* [x] Revisar gravação
+* [x] Publicar/separar vídeo para entrega
+* [x] Obter material necessário para entrega
 
 ---
 
 ## Fase 7 - Entrega
 
-* [ ] Revisar arquivos YAML
-* [ ] Revisar Dockerfiles
-* [ ] Revisar README
-* [ ] Revisar ROADMAP
-* [ ] Conferir documentação em PDF
-* [ ] Conferir prints e evidências
-* [ ] Conferir link do vídeo
-* [ ] Verificar se todos os requisitos do trabalho foram atendidos
-* [ ] Realizar revisão final do projeto
-* [ ] Enviar projeto
+* [x] Revisar arquivos YAML
+* [x] Revisar Dockerfiles
+* [x] Revisar README
+* [x] Revisar ROADMAP
+* [x] Conferir documentação em PDF
+* [x] Conferir prints e evidências
+* [x] Conferir Issues e GitHub Project
+* [x] Conferir vídeo
+* [x] Verificar se todos os requisitos do trabalho foram atendidos
+* [x] Realizar revisão final do projeto
+* [x] Separar os materiais para entrega
+* [x] Finalizar o projeto
+* [x] Preparar repositório para entrega
+
+---
+
+# Status Final
+
+**Projeto concluído.** ✅
+
+Todas as etapas planejadas foram realizadas, incluindo a implementação com Docker, a orquestração com Kubernetes, a validação das aplicações, o teste de resiliência, a documentação, as evidências, o vídeo de apresentação e a preparação dos materiais finais para entrega.
